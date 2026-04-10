@@ -1,0 +1,7 @@
+@model SreDemo.Web.Models.SitePage
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<h2 class="mb-4">@Model.Title</h2>
+@Html.Raw(Model.Content)
